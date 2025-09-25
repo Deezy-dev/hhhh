@@ -1,0 +1,1 @@
+# Backend package for Fake Camera Extension

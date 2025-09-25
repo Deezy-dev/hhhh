@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "Fake Camera Extension",
+  "version": "1.0",
+  "description": "Replace real camera with pre-recorded video on webcamtests.com",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "scripting",
+    "webNavigation"
+  ],
+  "host_permissions": [
+    "https://webcamtests.com/*",
+    "https://idnvui.vfsglobal.com/*",
+    "https://*.vfsglobal.com/*"
+  ],
+  "background": {
+    "service_worker": "sw.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://webcamtests.com/*", "https://idnvui.vfsglobal.com/*", "https://*.vfsglobal.com/*"],
+      "js": ["content.js"],
+      "css": ["panel.css"],
+      "run_at": "document_start"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": ["injected.js"],
+      "matches": ["https://webcamtests.com/*", "https://idnvui.vfsglobal.com/*", "https://*.vfsglobal.com/*"]
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+content.js:32  Uncaught (in promise) TypeError: Eo.runtime.connect is not a function
+    at Object.connect (content.js:32:162)
+    at Wo (content.js:37:12)
+    at ls (content.js:66:33)
+    at us (content.js:66:246)
+    at content.js:74:280
+    at Generator.next (<anonymous>)
+    at Pt (content.js:9:1278)
+    at t (content.js:10:295)
+    at e (content.js:1:111)
+    at i (content.js:1:303)
+connect @ content.js:32
+Wo @ content.js:37
+ls @ content.js:66
+us @ content.js:66
+(anonymous) @ content.js:74
+Pt @ content.js:9
+t @ content.js:10
+e @ content.js:1
+i @ content.js:1
+(anonymous) @ content.js:1
+n @ content.js:1
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+[NEW] Explain Console errors by using Copilot in Edge: click
+         
+         to explain an error. 
+        Learn more
+        Don't show again
+content.js:32  Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'addListener')
+    at Object.addListener (content.js:32:124)
+    at content.js:79:391
+    at Object.then (content.js:15:259)
+    at content.js:75:421
+    at Generator.next (<anonymous>)
+    at Pt (content.js:9:1278)
+    at t (content.js:10:295)
+    at e (content.js:1:111)
+    at i (content.js:1:303)
+    at content.js:1:369
+addListener @ content.js:32
+(anonymous) @ content.js:79
+then @ content.js:15
+(anonymous) @ content.js:75
+Pt @ content.js:9
+t @ content.js:10
+e @ content.js:1
+i @ content.js:1
+(anonymous) @ content.js:1
+n @ content.js:1
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+content.js:32  Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'addListener')
+    at Object.addListener (content.js:32:124)
+    at content.js:79:391
+    at Object.then (content.js:15:259)
+    at content.js:75:421
+    at Generator.next (<anonymous>)
+    at Pt (content.js:9:1278)
+    at t (content.js:10:295)
+    at e (content.js:1:111)
+    at i (content.js:1:303)
+    at content.js:1:369
+addListener @ content.js:32
+(anonymous) @ content.js:79
+then @ content.js:15
+(anonymous) @ content.js:75
+Pt @ content.js:9
+t @ content.js:10
+e @ content.js:1
+i @ content.js:1
+(anonymous) @ content.js:1
+n @ content.js:1
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+content.js:32  Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'addListener')
+    at Object.addListener (content.js:32:124)
+    at content.js:79:391
+    at Object.then (content.js:15:259)
+    at content.js:75:421
+    at Generator.next (<anonymous>)
+    at Pt (content.js:9:1278)
+    at t (content.js:10:295)
+    at e (content.js:1:111)
+    at i (content.js:1:303)
+    at content.js:1:369
+addListener @ content.js:32
+(anonymous) @ content.js:79
+then @ content.js:15
+(anonymous) @ content.js:75
+Pt @ content.js:9
+t @ content.js:10
+e @ content.js:1
+i @ content.js:1
+(anonymous) @ content.js:1
+n @ content.js:1
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+96Tracking Prevention blocked access to storage for <URL>.
+content.js:32  Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'addListener')
+    at Object.addListener (content.js:32:124)
+    at content.js:79:391
+    at Object.then (content.js:15:259)
+    at content.js:75:421
+    at Generator.next (<anonymous>)
+    at Pt (content.js:9:1278)
+    at t (content.js:10:295)
+    at e (content.js:1:111)
+    at i (content.js:1:303)
+    at content.js:1:369
+addListener @ content.js:32
+(anonymous) @ content.js:79
+then @ content.js:15
+(anonymous) @ content.js:75
+Pt @ content.js:9
+t @ content.js:10
+e @ content.js:1
+i @ content.js:1
+(anonymous) @ content.js:1
+n @ content.js:1
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(index):1  Attestation check for Attribution Reporting on https://www.googleadservices.com failed.
+(index):1  Attestation check for Attribution Reporting on https://www.googleadservices.com failed.
+content.js:32  Uncaught (in promise) TypeError: Cannot read properties of undefined (reading 'addListener')
+    at Object.addListener (content.js:32:124)
+    at content.js:79:391
+    at Object.then (content.js:15:259)
+    at content.js:75:421
+    at Generator.next (<anonymous>)
+    at Pt (content.js:9:1278)
+    at t (content.js:10:295)
+    at e (content.js:1:111)
+    at i (content.js:1:303)
+    at content.js:1:369
+addListener @ content.js:32
+(anonymous) @ content.js:79
+then @ content.js:15
+(anonymous) @ content.js:75
+Pt @ content.js:9
+t @ content.js:10
+e @ content.js:1
+i @ content.js:1
+(anonymous) @ content.js:1
+n @ content.js:1
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+(anonymous) @ content.js:83
+injected.js:100  Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+addRealisticNoise @ injected.js:100
+drawFrame @ injected.js:147
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+(anonymous) @ injected.js:158
+Promise.then
+(anonymous) @ injected.js:125
+injected.js:100  Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+addRealisticNoise @ injected.js:100
+drawFrame @ injected.js:147
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+(anonymous) @ injected.js:158
+Promise.then
+(anonymous) @ injected.js:125
+injected.js:100  Canvas2D: Multiple readback operations using getImageData are faster with the willReadFrequently attribute set to true. See: https://html.spec.whatwg.org/multipage/canvas.html#concept-canvas-will-read-frequently
+addRealisticNoise @ injected.js:100
+drawFrame @ injected.js:147
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+requestAnimationFrame
+(anonymous) @ injected.js:154
+setTimeout
+drawFrame @ injected.js:154
+(anonymous) @ injected.js:158
+Promise.then
+(anonymous) @ injected.js:125
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296
+(index):1  Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints

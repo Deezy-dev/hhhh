@@ -1,0 +1,651 @@
+/* CSS isolé pour Fake Camera Extension - Préfixes FCE pour éviter conflits */
+
+/* Reset isolé pour l'extension uniquement */
+.fce-reset, .fce-reset * {
+    margin: 0 !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+}
+
+/* Panel principal optimisé pour VFS Global */
+#fce-main-panel {
+    position: fixed !important;
+    top: 20px !important;
+    right: 20px !important;
+    width: 200px !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-radius: 12px !important;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4) !important;
+    z-index: 2147483647 !important;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+    font-size: 12px !important;
+    color: white !important;
+    backdrop-filter: blur(15px) !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    animation: fce-slideIn 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+    pointer-events: auto !important;
+    user-select: none !important;
+    isolation: isolate !important;
+    contain: layout style paint !important;
+}
+
+@keyframes fce-slideIn {
+    from { transform: translateX(100%) scale(0.8); opacity: 0; }
+    to { transform: translateX(0) scale(1); opacity: 1; }
+}
+
+@keyframes fce-pulse {
+    0% { box-shadow: 0 0 0 0 rgba(0, 200, 81, 0.4); }
+    70% { box-shadow: 0 0 0 10px rgba(0, 200, 81, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(0, 200, 81, 0); }
+}
+
+/* Header du panel */
+#fce-main-panel .fce-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    padding: 12px 16px !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2) !important;
+    cursor: move !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+    border-radius: 12px 12px 0 0 !important;
+}
+
+#fce-main-panel .fce-header:hover {
+    background: rgba(255, 255, 255, 0.25) !important;
+}
+
+#fce-main-panel .fce-header h3 {
+    margin: 0 !important;
+    font-size: 14px !important;
+    font-weight: 700 !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 6px !important;
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Bouton de gestion optimisé */
+.fce-manage-btn {
+    background: rgba(255, 255, 255, 0.25) !important;
+    border: none !important;
+    color: white !important;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 8px !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    font-weight: bold !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+    backdrop-filter: blur(10px) !important;
+    pointer-events: auto !important;
+    touch-action: manipulation !important;
+}
+
+.fce-manage-btn:hover {
+    background: rgba(255, 255, 255, 0.4) !important;
+    transform: scale(1.05) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+/* Contenu du panel */
+#fce-main-panel .fce-content {
+    padding: 16px !important;
+}
+
+/* Section switch optimisée */
+.fce-switch-section {
+    margin-bottom: 16px !important;
+    pointer-events: auto !important;
+}
+
+.fce-section-title {
+    font-size: 11px !important;
+    font-weight: 600 !important;
+    margin-bottom: 12px !important;
+    color: rgba(255, 255, 255, 0.9) !important;
+    text-transform: uppercase !important;
+    letter-spacing: 1px !important;
+    text-align: center !important;
+}
+
+.fce-switch-grid {
+    display: grid !important;
+    grid-template-columns: 1fr 1fr 1fr !important;
+    gap: 8px !important;
+}
+
+.fce-switch-btn {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+    padding: 8px 4px !important;
+    border-radius: 8px !important;
+    font-size: 10px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    gap: 4px !important;
+    min-height: 50px !important;
+    backdrop-filter: blur(5px) !important;
+    pointer-events: auto !important;
+    touch-action: manipulation !important;
+    -webkit-tap-highlight-color: transparent !important;
+    -webkit-touch-callout: none !important;
+    -webkit-user-select: none !important;
+}
+
+.fce-switch-btn:disabled {
+    opacity: 0.4 !important;
+    cursor: not-allowed !important;
+    transform: none !important;
+}
+
+.fce-switch-btn:hover:not(:disabled) {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border-color: rgba(255, 255, 255, 0.4) !important;
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2) !important;
+}
+
+.fce-switch-btn.fce-active {
+    background: rgba(0, 200, 81, 0.3) !important;
+    border-color: #00c851 !important;
+    animation: fce-pulse 2s infinite !important;
+}
+
+.fce-switch-btn.fce-active:hover {
+    background: rgba(0, 200, 81, 0.4) !important;
+}
+
+.fce-slot-number {
+    background: rgba(255, 255, 255, 0.3) !important;
+    color: white !important;
+    width: 20px !important;
+    height: 20px !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-size: 10px !important;
+    font-weight: bold !important;
+}
+
+.fce-active .fce-slot-number {
+    background: #00c851 !important;
+    box-shadow: 0 0 8px rgba(0, 200, 81, 0.5) !important;
+}
+
+.fce-slot-name {
+    font-size: 8px !important;
+    text-align: center !important;
+    opacity: 0.9 !important;
+    line-height: 1.2 !important;
+    max-width: 100% !important;
+    overflow: hidden !important;
+    text-overflow: ellipsis !important;
+    white-space: nowrap !important;
+}
+
+/* Status indicator */
+.fce-status {
+    font-size: 10px !important;
+    padding: 8px 12px !important;
+    border-radius: 6px !important;
+    background: rgba(0, 0, 0, 0.3) !important;
+    border-left: 3px solid !important;
+    margin-top: 12px !important;
+    text-align: center !important;
+    backdrop-filter: blur(5px) !important;
+}
+
+.fce-status.fce-success { border-color: #00c851 !important; }
+.fce-status.fce-error { border-color: #ff4444 !important; }
+.fce-status.fce-warning { border-color: #ffbb33 !important; }
+.fce-status.fce-info { border-color: #33b5e5 !important; }
+
+/* Pop-up prioritaire optimisé */
+#fce-video-popup {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.8) !important;
+    z-index: 2147483647 !important;
+    display: none !important;
+    justify-content: center !important;
+    align-items: center !important;
+    backdrop-filter: blur(10px) !important;
+    pointer-events: auto !important;
+    user-select: none !important;
+    isolation: isolate !important;
+    contain: layout style paint !important;
+}
+
+#fce-video-popup.fce-show {
+    display: flex !important;
+    animation: fce-fadeIn 0.3s ease-out !important;
+}
+
+@keyframes fce-fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.fce-popup-content {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-radius: 16px !important;
+    padding: 24px !important;
+    width: min(90vw, 500px) !important;
+    max-height: 80vh !important;
+    overflow-y: auto !important;
+    border: 2px solid rgba(255, 255, 255, 0.3) !important;
+    box-shadow: 0 16px 48px rgba(0, 0, 0, 0.5) !important;
+    animation: fce-slideUp 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94) !important;
+}
+
+@keyframes fce-slideUp {
+    from { transform: translateY(50px) scale(0.9); opacity: 0; }
+    to { transform: translateY(0) scale(1); opacity: 1; }
+}
+
+.fce-popup-header {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: center !important;
+    margin-bottom: 20px !important;
+}
+
+.fce-popup-title {
+    color: white !important;
+    font-size: 18px !important;
+    font-weight: 700 !important;
+    margin: 0 !important;
+}
+
+.fce-close-btn {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: none !important;
+    color: white !important;
+    width: 32px !important;
+    height: 32px !important;
+    border-radius: 50% !important;
+    cursor: pointer !important;
+    font-size: 18px !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    transition: all 0.2s ease !important;
+}
+
+.fce-close-btn:hover {
+    background: rgba(255, 100, 100, 0.5) !important;
+    transform: scale(1.1) !important;
+}
+
+/* Video slots dans le pop-up */
+.fce-video-slots {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 16px !important;
+}
+
+.fce-slot-item {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border: 2px solid rgba(255, 255, 255, 0.2) !important;
+    border-radius: 12px !important;
+    padding: 16px !important;
+    transition: all 0.3s ease !important;
+}
+
+.fce-slot-item.fce-slot-active {
+    border-color: #00c851 !important;
+    background: rgba(0, 200, 81, 0.1) !important;
+    box-shadow: 0 0 16px rgba(0, 200, 81, 0.3) !important;
+}
+
+.fce-slot-header {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+    margin-bottom: 12px !important;
+}
+
+.fce-slot-upload {
+    flex: 1 !important;
+    padding: 8px !important;
+    border: 2px dashed rgba(255, 255, 255, 0.3) !important;
+    border-radius: 8px !important;
+    background: rgba(255, 255, 255, 0.05) !important;
+    color: white !important;
+    font-size: 12px !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.fce-slot-upload:hover {
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.fce-slot-upload::file-selector-button {
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: none !important;
+    color: white !important;
+    padding: 6px 12px !important;
+    border-radius: 6px !important;
+    margin-right: 8px !important;
+    cursor: pointer !important;
+    font-size: 11px !important;
+    transition: all 0.2s ease !important;
+}
+
+.fce-slot-upload::file-selector-button:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+.fce-slot-info {
+    font-size: 11px !important;
+    color: rgba(255, 255, 255, 0.8) !important;
+    margin-bottom: 8px !important;
+    min-height: 16px !important;
+    line-height: 1.3 !important;
+}
+
+.fce-slot-preview {
+    width: 100% !important;
+    max-height: 120px !important;
+    border-radius: 8px !important;
+    border: 1px solid rgba(255, 255, 255, 0.2) !important;
+    background: rgba(0, 0, 0, 0.3) !important;
+    display: none !important;
+}
+
+.fce-slot-preview.fce-show {
+    display: block !important;
+}
+
+/* Responsive pour mobile */
+@media (max-width: 768px) {
+    #fce-main-panel {
+        width: 180px !important;
+        top: 10px !important;
+        right: 10px !important;
+    }
+    
+    .fce-popup-content {
+        width: 95vw !important;
+        padding: 16px !important;
+    }
+    
+    .fce-switch-grid {
+        gap: 6px !important;
+    }
+    
+    .fce-switch-btn {
+        min-height: 45px !important;
+        font-size: 9px !important;
+    }
+}
+
+/* Draggable */
+#fce-main-panel.fce-dragging {
+    transition: none !important;
+    cursor: move !important;
+}
+
+/* Overlay pour empêcher les interactions */
+.fce-no-interact {
+    pointer-events: none !important;
+    user-select: none !important;
+}
+
+/* ===== AUTHENTICATION STYLES ===== */
+
+/* Authentication Popup */
+#fce-auth-popup {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background: rgba(0, 0, 0, 0.8) !important;
+    z-index: 2147483646 !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transition: all 0.3s ease !important;
+}
+
+#fce-auth-popup.fce-show {
+    opacity: 1 !important;
+    visibility: visible !important;
+}
+
+.fce-auth-section {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    border-radius: 12px !important;
+    padding: 20px !important;
+    margin: 20px 0 !important;
+}
+
+.fce-auth-tabs {
+    display: flex !important;
+    margin-bottom: 20px !important;
+    border-radius: 8px !important;
+    overflow: hidden !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+}
+
+.fce-tab-btn {
+    flex: 1 !important;
+    padding: 12px !important;
+    background: transparent !important;
+    border: none !important;
+    color: white !important;
+    font-weight: 500 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+}
+
+.fce-tab-btn.fce-tab-active {
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+}
+
+.fce-auth-form {
+    display: block !important;
+}
+
+.fce-auth-form.fce-hidden {
+    display: none !important;
+}
+
+.fce-form-group {
+    margin-bottom: 15px !important;
+}
+
+.fce-form-group label {
+    display: block !important;
+    color: white !important;
+    margin-bottom: 5px !important;
+    font-weight: 500 !important;
+    font-size: 14px !important;
+}
+
+.fce-form-group input {
+    width: 100% !important;
+    padding: 12px !important;
+    border: 1px solid rgba(255, 255, 255, 0.3) !important;
+    border-radius: 6px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: white !important;
+    font-size: 14px !important;
+    box-sizing: border-box !important;
+}
+
+.fce-form-group input::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.fce-form-group input:focus {
+    outline: none !important;
+    border-color: rgba(255, 255, 255, 0.5) !important;
+    background: rgba(255, 255, 255, 0.15) !important;
+}
+
+.fce-auth-btn {
+    width: 100% !important;
+    padding: 12px !important;
+    background: linear-gradient(135deg, #4CAF50, #45a049) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 6px !important;
+    font-weight: 600 !important;
+    cursor: pointer !important;
+    transition: all 0.2s ease !important;
+    font-size: 14px !important;
+    margin: 5px 0 !important;
+}
+
+.fce-auth-btn:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+}
+
+.fce-auth-btn.fce-secondary {
+    background: linear-gradient(135deg, #2196F3, #1976D2) !important;
+}
+
+.fce-subscription-info {
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 8px !important;
+    padding: 15px !important;
+    margin-top: 20px !important;
+    color: white !important;
+}
+
+.fce-subscription-info h3 {
+    margin: 0 0 10px 0 !important;
+    color: #FFD700 !important;
+}
+
+.fce-subscription-info p {
+    margin: 5px 0 !important;
+    font-size: 14px !important;
+    line-height: 1.4 !important;
+}
+
+.fce-user-badge {
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+    padding: 8px 12px !important;
+    background: rgba(255, 255, 255, 0.1) !important;
+    border-radius: 20px !important;
+    color: white !important;
+    font-size: 14px !important;
+}
+
+.fce-logout-btn {
+    padding: 4px 8px !important;
+    background: rgba(255, 255, 255, 0.2) !important;
+    color: white !important;
+    border: none !important;
+    border-radius: 12px !important;
+    cursor: pointer !important;
+    font-size: 12px !important;
+    transition: all 0.2s ease !important;
+}
+
+.fce-logout-btn:hover {
+    background: rgba(255, 255, 255, 0.3) !important;
+}
+
+.fce-auth-check {
+    margin: 20px 0 !important;
+    text-align: center !important;
+}
+
+.fce-auth-loading {
+    color: #2196f3 !important;
+    font-size: 16px !important;
+    padding: 20px !important;
+}
+
+.fce-auth-required, .fce-activation-required {
+    background: rgba(255, 152, 0, 0.1) !important;
+    border: 1px solid #ff9800 !important;
+    border-radius: 8px !important;
+    padding: 20px !important;
+    color: white !important;
+}
+
+.fce-auth-required h3, .fce-activation-required h3 {
+    margin: 0 0 10px 0 !important;
+    color: #ffcc02 !important;
+}
+
+.fce-auth-required p, .fce-activation-required p {
+    margin: 10px 0 !important;
+    line-height: 1.4 !important;
+}
+
+.fce-activation-buttons {
+    display: flex !important;
+    gap: 10px !important;
+    margin-top: 15px !important;
+    flex-wrap: wrap !important;
+}
+
+.fce-activation-buttons .fce-auth-btn {
+    flex: 1 !important;
+    min-width: 120px !important;
+}
+
+.fce-auth-success {
+    background: rgba(76, 175, 80, 0.1) !important;
+    border: 1px solid #4caf50 !important;
+    border-radius: 8px !important;
+    padding: 15px !important;
+    color: white !important;
+}
+
+.fce-status-indicator {
+    font-size: 16px !important;
+    font-weight: 600 !important;
+    margin-bottom: 5px !important;
+}
+
+.fce-activation-info {
+    font-size: 14px !important;
+    opacity: 0.9 !important;
+}
+
+.fce-payment-link {
+    display: inline-block !important;
+    padding: 10px 20px !important;
+    background: linear-gradient(135deg, #ff5722, #e64a19) !important;
+    color: white !important;
+    text-decoration: none !important;
+    border-radius: 6px !important;
+    margin-top: 10px !important;
+    font-weight: 600 !important;
+    transition: all 0.2s ease !important;
+}
+
+.fce-payment-link:hover {
+    transform: translateY(-1px) !important;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3) !important;
+}

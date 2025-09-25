@@ -1,0 +1,140 @@
+[FCE] Activating full hostile environment protection for VFS Global
+content.js:23 [FCE] Requesting MAIN world injection from service worker
+content.js:1749 [FCE] Initializing extension in hostile environment protection mode
+content.js:1764 [FCE] Extension initialization completed successfully
+content.js:1749 [FCE] Initializing extension in hostile environment protection mode
+content.js:1764 [FCE] Extension initialization completed successfully
+content.js:32 [FCE] MAIN world injection failed, trying fallback: undefined
+error401:1 Unchecked runtime.lastError: The message port closed before a response was received.Understand this error
+content.js:87 Refused to execute inline script because it violates the following Content Security Policy directive: "script-src 'self' 'wasm-unsafe-eval' 'inline-speculation-rules' http://localhost:* http://127.0.0.1:* chrome-extension://1b863f00-bf16-420a-a588-0e7fd5e2c27d/". Either the 'unsafe-inline' keyword, a hash ('sha256-gg+KdcfAX13epYDCtPM7ffV3viCk7aFqzM+yKN9DoJg='), or a nonce ('nonce-...') is required to enable inline execution.
+
+injectScriptContent @ content.js:87
+(anonymous) @ content.js:50
+Promise.then
+injectScriptFallback @ content.js:49
+(anonymous) @ content.js:33Understand this error
+2content.js:13 [FCE] Updating nonce from service worker for unified communication
+injected.js:13 [FCE-Injected] Using global nonce from service worker injection
+injected.js:482 [FCE-Injected] Injection verification: {getUserMediaPatched: true, nonce: 'fce_sw_1758716149103_bbik3haeg', injectionMethod: 'service-worker'}
+injected.js:13 [FCE-Injected] Using global nonce from service worker injection
+injected.js:482 [FCE-Injected] Injection verification: {getUserMediaPatched: true, nonce: 'fce_sw_1758716149103_bbik3haeg', injectionMethod: 'service-worker'}
+content.js:430 [FCE] File detected for slot 1: aa.mp4
+content.js:1234 [FCE] Processing video upload for slot 1: aa.mp4
+content.js:1267 [FCE] Updating switch button for slot 1 with name: aa.mp4
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179786}
+content.js:430 [FCE] File detected for slot 1: aa.mp4
+content.js:1234 [FCE] Processing video upload for slot 1: aa.mp4
+content.js:1267 [FCE] Updating switch button for slot 1 with name: aa.mp4
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179797}
+content.js:430 [FCE] File detected for slot 1: aa.mp4
+content.js:1234 [FCE] Processing video upload for slot 1: aa.mp4
+content.js:1267 [FCE] Updating switch button for slot 1 with name: aa.mp4
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179807}
+content.js:430 [FCE] File detected for slot 1: aa.mp4
+content.js:1234 [FCE] Processing video upload for slot 1: aa.mp4
+content.js:1267 [FCE] Updating switch button for slot 1 with name: aa.mp4
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179823}
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:1277 [FCE Debug] Delayed button update for slot 1
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179932}
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179936}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716179939}
+content.js:1277 [FCE Debug] Delayed button update for slot 1
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716180221}
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:1277 [FCE Debug] Delayed button update for slot 1
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716180226}
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:1277 [FCE Debug] Delayed button update for slot 1
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716180231}
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:512 [FCE] ensureButtonShowsFileName for slot 1: aa.mp4
+content.js:548 [FCE] Button 1 already shows: aa.mp4
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716188281}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716188289}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716189215}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716189220}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716189234}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716189238}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716194331}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716194335}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716195179}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716195183}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716195557}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716195560}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716202717}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716202722}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716204434}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716204437}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716205089}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716205181}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716212518}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716212521}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716214348}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716214421}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716214659}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716214672}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716349988}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716349990}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716360720}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716360725}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716360742}
+content.js:486 [FCE] updateSwitchButtonForVFS called for slot 1: aa.mp4
+content.js:504 [FCE] Stored in registry: {slotNumber: 1, fileName: 'aa.mp4', shortName: 'aa.mp4', timestamp: 1758716360746}

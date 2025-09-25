@@ -1,0 +1,383 @@
+[FCE] Requesting MAIN world injection from service worker
+content.js:32 [FCE] MAIN world injection failed, trying fallback: undefined
+(index):294 Unchecked runtime.lastError: The message port closed before a response was received.Understand this error
+content.js:1553 [FCE] Initializing extension in hostile environment protection mode
+content.js:1565 [FCE] Extension initialization completed successfully
+2content.js:13 [FCE] Updating nonce from service worker for unified communication
+content.js:87 Refused to execute inline script because it violates the following Content Security Policy directive: "script-src 'self' 'wasm-unsafe-eval' 'inline-speculation-rules' http://localhost:* http://127.0.0.1:* chrome-extension://59aeb9d4-b3b8-496a-8399-77aaf12d2b94/". Either the 'unsafe-inline' keyword, a hash ('sha256-gg+KdcfAX13epYDCtPM7ffV3viCk7aFqzM+yKN9DoJg='), or a nonce ('nonce-...') is required to enable inline execution.
+
+injectScriptContent @ content.js:87
+(anonymous) @ content.js:50
+Promise.then
+injectScriptFallback @ content.js:49
+(anonymous) @ content.js:33Understand this error
+dis.criteo.com/dis/usersync.aspx?r=4&p=14&cp=google&cu=1&url=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dcjp%26google_hm%3D%40%40CRITEO_USERID%40%40%26google_push%3DAXcoOmQmoRIQtsFYGX6xs6B83JN859FGcaxRoUbcVU5xsUbcc1QcggGnZzpPwIhLovlnCU65dfj250qxBds_4LsSaItcKLhV1O3gt-U&google_gid=CAESELJX8CTq61XA-xLEE2tvoTM&google_cver=1:1  GET https://dis.criteo.com/dis/usersync.aspx?r=4&p=14&cp=google&cu=1&url=https%3A%2F%2Fcm.g.doubleclick.net%2Fpixel%3Fgoogle_nid%3Dcjp%26google_hm%3D%40%40CRITEO_USERID%40%40%26google_push%3DAXcoOmQmoRIQtsFYGX6xs6B83JN859FGcaxRoUbcVU5xsUbcc1QcggGnZzpPwIhLovlnCU65dfj250qxBds_4LsSaItcKLhV1O3gt-U&google_gid=CAESELJX8CTq61XA-xLEE2tvoTM&google_cver=1 net::ERR_NAME_NOT_RESOLVED
+Image
+q @ cookie_push_onload.html:6Understand this error
+injected.js:13 [FCE-Injected] Using global nonce from service worker injection
+injected.js:482 [FCE-Injected] Injection verification: {getUserMediaPatched: true, nonce: 'fce_sw_1758713579453_woyvixcdr', injectionMethod: 'service-worker'}
+injected.js:13 [FCE-Injected] Using global nonce from service worker injection
+injected.js:482 [FCE-Injected] Injection verification: {getUserMediaPatched: true, nonce: 'fce_sw_1758713579453_woyvixcdr', injectionMethod: 'service-worker'}
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
+(index):1 Uncaught (in promise) OverconstrainedError: Cannot satisfy constraints
+Promise.then
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+(anonymous) @ main.min.js?0.2.8:34
+Promise.catch
+d @ main.min.js?0.2.8:34
+apply_maxres @ main.min.js?0.2.8:35
+play @ main.min.js?0.2.8:12
+(anonymous) @ main.min.js?0.2.8:35
+(anonymous) @ main.min.js?0.2.8:33
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:29
+setTimeout
+add @ main.min.js?0.2.8:29
+(anonymous) @ main.min.js?0.2.8:32
+(anonymous) @ main.min.js?0.2.8:15
+run @ main.min.js?0.2.8:15
+(anonymous) @ main.min.js?0.2.8:15
+i @ jquery.js?0.2.8:35
+dispatch @ jquery.js?0.2.8:306
+pe.event.add.m.handle @ jquery.js?0.2.8:296Understand this error
